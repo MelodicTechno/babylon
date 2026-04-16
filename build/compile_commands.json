@@ -1,0 +1,8 @@
+[
+{
+  "directory": "E:/code/babylon/build",
+  "command": "E:\\llvm\\bin\\clang++.exe -O0 -g -Xclang -gcodeview -D_DEBUG -D_DLL -D_MT -Xclang --dependent-lib=msvcrtd -o CMakeFiles\\babylon.dir\\src\\main.cpp.obj -c E:\\code\\babylon\\src\\main.cpp",
+  "file": "E:/code/babylon/src/main.cpp",
+  "output": "E:/code/babylon/build/CMakeFiles/babylon.dir/src/main.cpp.obj"
+}
+]
